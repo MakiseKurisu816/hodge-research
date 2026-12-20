@@ -31,3 +31,5 @@
 - [Weil 型四维簇的有限域见证检验](notes/2026-12-20-weil-prime-witness-test.md)：直接投影到 Weil 平面可用一个可提升曲面生成两个有理方向；普通相交行列式有明确的完整交误判。在几何自同态中心性条件下，除子乘积不能提供见证。
 
 - [两种有限域正对照](notes/2026-12-20-weil-finite-field-benchmarks.md)：分裂四次幂的显式对角曲面次数 72、Weil 投影交数 2；另一个已知 CM 例子的八个 Frobenius 估值模式两两不同，几何中心性成立，统一见证次数来自 Schoen–Milne 的已有代数循环，尚无具体数值。
+
+- [Weil 曲面的六维必要条件与乘积排除](notes/2026-12-20-weil-product-surface-obstruction.md)：非零见证的曲面上同调必须容纳一侧六维外平方；在 CM 中心性正例满足的 Frobenius 条件下，两个曲线乘积支配的曲面一律无法给出见证。
