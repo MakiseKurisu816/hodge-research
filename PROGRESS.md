@@ -33,3 +33,7 @@
 - [两种有限域正对照](notes/2026-12-20-weil-finite-field-benchmarks.md)：分裂四次幂的显式对角曲面次数 72、Weil 投影交数 2；另一个已知 CM 例子的八个 Frobenius 估值模式两两不同，几何中心性成立，统一见证次数来自 Schoen–Milne 的已有代数循环，尚无具体数值。
 
 - [Weil 曲面的六维必要条件与乘积排除](notes/2026-12-20-weil-product-surface-obstruction.md)：非零见证的曲面上同调必须容纳一侧六维外平方；在 CM 中心性正例满足的 Frobenius 条件下，两个曲线乘积支配的曲面一律无法给出见证。
+
+## 2026-12-21
+
+- [中心 CM 四维簇的图像归约](notes/2026-12-21-weil-witness-graph-normal-form.md) 将任何非零 Weil 见证替换为其三维因子像因子之消解上的有效图像（保留 Weil 投影，次数至多平方）。排除光滑或只有有理奇点的正规像因子、等模纤维族及一般纤维亏格不超过 3。核对了固定 Picard 曲线模型在 43 的点数。尚未得出显式曲面。Markman 的任意判别式 Weil 四维簇代数性作为已知基准，不记为本轮成果。
