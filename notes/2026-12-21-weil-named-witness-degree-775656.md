@@ -1,5 +1,7 @@
 # 一个指定的几何整 Weil 曲面及次数上界 775,656
 
+后续计算：见[精确次数与泛纤维](2026-12-21-weil-named-witness-exact-degree.md)，本页的上界对指定曲面取到。
+
 接续[显式四次曲线图种子](2026-12-21-weil-explicit-plane-quartic-graph-seed.md)。令 $U$ 为该图种子经连接与射影 Kummer 逆像得到的几何整曲面。选定本原 21 次单位根 $\zeta$，令 $U_1$ 为只将 $X_1$ 乘 $\zeta$ 后的 $U$。**直接取 $S=\overline{\kappa(U_1)}_{\rm red}$，不需要在候选间测试，也不需要再选卫星旋转。** 这是一个几何整曲面，Weil 投影非零，且
 $$
  \deg_{3H} S\le 775\,656 .
