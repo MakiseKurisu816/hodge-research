@@ -41,3 +41,5 @@
 - [模 43 的最小见证域与正规像的例外曲线](notes/2026-12-21-weil-witness-cubic-field-and-exceptional-curve.md)：按精确 Frobenius 分解，Weil 投影的两个扭曲特征值是本原三次单位根，故几何见证不能在基域定义，至少需三次扩张。给出除子乘积的完全匹配判据，模 43 的模型即使扩域也不通过；正规像的消解还必须有例外曲线非平凡地映到指定椭圆曲线。未构造见证。
 
 - [固定 Picard 模型的 Fermat 映射与次数下界](notes/2026-12-21-weil-picard-fermat-map-and-degree-floor.md)：给出到指定 Picard 曲线的显式 42 次 Fermat 覆盖；证明复数域整见证在产品主极化下次数至少 $12d+12$（$d$ 为投影泛次数），并给出模 43 三次域上的两相交数投影检验。尚待完成从 Fermat 中间对应到有效曲面的合成。
+
+- [Fermat 对应给出的有效 Weil 曲面及次数上界](notes/2026-12-21-weil-effective-fermat-surface-bound.md)：固定 Picard–CM 模型在特征零有非零 Weil 见证，且同一构造在模 43 达到恰好三次的最小扩张次数。两者在 $3H$ 下均给出次数上界 833,857,727,826,503,520；尚未提取成功分支的独立方程，不是一般霍奇猜想的证明。
