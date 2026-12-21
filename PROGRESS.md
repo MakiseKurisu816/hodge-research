@@ -212,3 +212,5 @@
 - [Klein 六次曲线的属二四次商：12 个目标筛选](notes/2026-12-21-weil-klein-sextic-quartic-genus-two-target-sieve.md)：排除目标的导数 3 椭圆等源因子；相应 S4 目标的主极化 Jacobian 至多 12 类，分别迫使原曲线有 8 次或 12 次最优椭圆映射。未判定四次商是否存在。
 
 - [原导数 21 的三种 Fermat 曲面除子乘积构造](notes/2026-12-21-weil-conductor-21-fermat-divisor-product-routes.md)：原六元字符有三种普通 3+3 分解，其两侧全部 Galois 共轭均为 (1,1)，可用两条代数除子之积转移非零源字符。尚无低次数除子方程或更低次数的 Weil 像。
+
+- [原导数 21 的显式双层 Fermat 源构造](notes/2026-12-21-weil-conductor-21-explicit-nested-star-source.md)：两条次数 6 的椭圆映射有同一 j=-3375；拉回椭圆对角线，先各做一次内层对应，再做外层 Shioda–Katsura 对应，给出可写方程的非零源候选。Fermat 四维簇上的源次数上界为 56,010,528；尚未算最终 Weil 像的次数，不是对 32,076 的改进。
