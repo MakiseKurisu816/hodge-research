@@ -1,0 +1,39 @@
+# Constraints on nonhyperelliptic triple quotients of the Klein sextic
+
+Let \(Q\) be the smooth Klein plane sextic with hyperplane bundle \(L=\mathcal O_Q(1)\), in characteristic zero or \(43\). Consider a hypothesized non-Galois triple cover \(f:Q\to Y\) with \(Y\) smooth nonhyperelliptic of genus \(h=3\) or \(4\). These are the two cases of rotation order three left by the [hyperelliptic exclusion](2026-12-21-weil-klein-sextic-hyperelliptic-exclusion.md). Neither case is excluded below.
+
+## The collinearity divisor
+
+Put \(E=f_*L\); Riemann–Roch gives \(\deg E=3h-6\). The evaluation \(H^0(Q,L)\otimes\mathcal O_Y\to E\) has rank at least two in every fiber: two independent linear forms cannot both vanish on a length-three scheme in the plane. Thus its determinant cuts out the locus of collinear length-three fibers, provided it is not identically zero. This applies also to ramified fibers, with their scheme structure.
+
+Suppose instead it has rank two everywhere, and denote its rank-two image quotient of \(\mathcal O_Y^3\) by \(A\). This defines a map \(\lambda:Y\to(\mathbb P^2)^\vee\) of fiber lines, with \(d=\deg A=\deg\lambda^*\mathcal O(1)\). Let \(\pi:T=\mathbb P_Y(A)\to Y\) denote the incidence ruled surface, with tautological class \(H\) in the quotient convention \(\pi_*\mathcal O(H)=A\). The graph of \(f\) embeds \(Q\) as a Cartier divisor on \(T\): the ambient graph in \(Y\times\mathbb P^2\) lies scheme-theoretically in this incidence surface. Its class is \(3H+\pi^*M\) for some line bundle \(M\) on \(Y\). Since \(H^2=d\) and \(\deg(H|_Q)=6\), \(\deg M=6-3d\). Pushing the Cartier sequence twisted by \(H\), and using \(R^1\pi_*\mathcal O(-2H)=(\det A)^{-1}\), gives
+\[
+0\longrightarrow A\longrightarrow E\longrightarrow (\det A)^{-1}\otimes M^{-1}\longrightarrow0.
+\]
+Consequently \(\deg E=3d-6\) and \(d=h\).
+
+The image of \(\lambda\) is not a point. If it is a line, projection of \(Q\) from the common point of the fiber lines would have degree \(3d\ge9\), impossible for a plane sextic. If the image has degree \(d\) and \(\lambda\) is birational, the genus is at most the arithmetic genus of a plane cubic (\(1\)) or quartic (\(3\)), respectively. When \(d=4\) the only additional factorization of the degree is degree two onto a dual conic, which makes \(Y\) hyperelliptic. Thus the determinant is nonzero.
+
+Write \(C_{\rm col}\) for its zero divisor; it has **scheme length 3 if \(h=3\), and 6 if \(h=4\)**. These need not be distinct fibers. Write \(B_f=f_*R_f\) for the weighted discriminant divisor, where \(R_f\) is the ramification divisor (not the parity branch locus of a quadratic resolvent). The [trace determinant and norm of the different](https://stacks.math.columbia.edu/tag/0BWA) give \(\mathcal O(B_f)=(\det f_*\mathcal O_Q)^{-2}\). Also \(\mathcal O(C_{\rm col})=\det(f_*L)=\operatorname{Nm}_f(L)\otimes\det f_*\mathcal O_Q\). Taking the norm of \(L^3=K_Q=f^*K_Y\otimes\mathcal O(R_f)\) now gives
+\[
+6C_{\rm col}+B_f\sim 6K_Y .
+\]
+For \(h=4\), the cover is étale, \(B_f=0\), and \(\mathcal O(C_{\rm col})=K_Y\otimes\epsilon\otimes\eta\), where \(\epsilon=\det f_*\mathcal O_Q\) is the nontrivial sign two-torsion and \(\eta^3=1\).
+
+## Genus four: only a birational degree-nine surface can occur
+
+Riemann–Hurwitz gives \(K_Q=f^*K_Y=3L\). In the [canonical \((2,3)\) complete intersection model](https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.12577) of \(Y\), denote its quadric by \(q=0\). Pulling back the four canonical coordinates gives four independent plane cubics \(G_i\). The polynomial \(q(G_i)\) is either identically zero or a nonzero multiple of the equation of \(Q\).
+
+The identically zero case cannot occur. For a smooth quadric, the relation is a \(2\times2\) determinant. Over the polynomial UFD, a rank-one matrix factors, after removing any common factor, as a column and row of coprime entries, whose degrees sum to at most three. This follows by dividing a nonzero column by its gcd and using primitivity to force polynomial row coefficients. Both resulting ruling pencils are nonconstant, but at least one is defined by forms of degree at most one, giving degree at most six on \(Q\). The pullback of a ruling on \(Y\) must instead have degree nine. For a cone the relation can be written \(G_0G_2=G_1^2\). Removing a common factor gives the square pattern \(P^2,PT,T^2\) with \(\deg P=\deg T\le1\). The same argument applies to the cone ruling. Independence rules out a constant pencil.
+
+It follows that the \(G_i\) have no common zero on \(\mathbb P^2\), since such a point would lie on \(Q\), where the pulled canonical series is basepoint-free. They give a finite map \(\Phi:\mathbb P^2\to S\subset\mathbb P^3\), by ampleness of \(\Phi^*\mathcal O(1)=\mathcal O(3)\). Since \(S\) spans \(\mathbb P^3\), \(\deg\Phi\cdot\deg S=9\) leaves only \((3,3)\) or \((1,9)\).
+
+In the cubic-surface case, \(S\cap V(q)=Y\) scheme-theoretically: its cubic equation lies in the canonical ideal and is not a multiple of the quadric. The smooth intersection avoids \(\operatorname{Sing}(S)\); a singular curve on \(S\) would meet it, so \(S\) is normal with at most isolated singularities. Adjunction gives \(K_S=-\mathcal O_S(1)\), whence \(\Phi^*K_S=K_{\mathbb P^2}\). Over \(S_{\mathrm{sm}}\) the separable differential determinant is a section of a trivial line bundle and extends across the finite complement in \(\mathbb P^2\), so it is a nonzero constant and the map there is finite étale. If that triple were not Galois, its Galois closure would induce a connected étale double cover of \(\mathbb P^2\) minus finitely many points. By [purity](https://stacks.math.columbia.edu/tag/0BJE) it extends to an étale double cover of \(\mathbb P^2\), impossible because its Picard group has no two-torsion and the ground field is algebraically closed. Thus the triple is cyclic, and its restriction to \(Q=\Phi^{-1}(Y)\) is cyclic, a contradiction.
+
+The only remaining genus-four model is a **finite birational normalization** \(\mathbb P^2\to S_9\). The quadric section is \(3Y\) as a Cartier divisor on the canonical quadric: its support is \(Y\), while its degree is 18, three times \(\deg Y=6\). This still does not decide existence.
+
+## Genus three: a cubic net test
+
+The ramification divisor has degree six. Pull back the canonical plane quartic coordinates of \(Y\), multiply by the canonical section of \(R_f\), and identify \(K_Q=3L\). They extend uniquely to a plane cubic net having fixed divisor exactly \(R_f\) on \(Q\). Removing a common plane factor would leave forms of degree \(d\le2\). The resulting plane rational map is dominant: a curve image of a rational plane is rational (restrict to a general line), whereas the image contains the canonical genus-three quartic. Its degree is at least three by the residue-field degree along \(Q\) over the quartic. This excludes \(d=1\). For \(d=2\) the plane degree formula after resolving base points gives \(\sum m_i^2=4-\deg(\Phi)\le1\). The resolved mobile class is \(2H\) or \(2H-E_0\) on the one-point blowup, both ample, so no curve is contracted. The pullback of the quartic contains \(Q\) with residual degree two, whose geometric components are rational. They cannot dominate a genus-three curve and cannot be contracted, a contradiction.
+
+Thus the cubic net has no common plane factor. In particular, for generators \(U,V,W\) and the smooth quartic equation \(P\) of \(Y\), \(P(U,V,W)=F_Q G\) with \(G\) sextic. Conversely a net with this divisibility, no common plane factor and fixed degree six on \(Q\) gives a triple cover: after dividing out the base divisor the map to the quartic has degree \(12/4\). To give the desired non-Galois candidate it must also fail to be pointwise invariant on the target under every order-three automorphism of \(Q\); a further test is needed for the required character transfer. No such net is constructed here.
