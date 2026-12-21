@@ -42,6 +42,8 @@ def minx(T):
 cubic = []
 special = []
 degrees = []
+all_rows = []
+sextic_signs = []
 for k in [1,2,3,7]:
     p = P(k)
     columns = [(p*w^j) % modulus for j in range(21)]
@@ -63,6 +65,15 @@ for k in [1,2,3,7]:
         assert q0.degree() == 1
         u0 = -q0[0]
         v = arm(F,z,r^k*u0)-arm(F,z,u0)
+        assert not v.is_zero()
+        X,Y = v.xy()
+        assert Y != 0
+        all_rows.append((k,f.degree(),minx(v)))
+        if k == 7:
+            assert X^43 != X and X^(43^2) == X and Y^(43^2) == Y
+            h = 29+(X-29)/3
+            assert h != 0 and (Y == h or Y == -h)
+            sextic_signs.append(1 if Y == h else -1)
         if is3(v):
             assert not v.is_zero() and v.xy()[1] != 0
             cubic.append((k,tuple(ZZ(a) for a in f.list()),minx(v)))
@@ -80,4 +91,17 @@ for k in [1,2,3,7]:
 assert degrees == [[2,4,12],[8,10],[2,2,3,4,7],[6,6]]
 assert cubic == [(3,(19,9,27,1),(32,14,36,1))]
 assert special == [(7,(39,1,32,1))]
-print("Verified ordinary cubic critical orbit and cubic branch-overlap orbit.")
+assert sorted(sextic_signs) == [-1,1]
+assert sorted(all_rows) == sorted([
+    (1,2,(11,41,1)),
+    (1,4,(4,42,24,11,1)),
+    (1,12,(5,24,0,30,8,34,16,41,26,32,11,12,1)),
+    (2,8,(20,6,41,26,11,39,21,10,1)),
+    (2,10,(19,14,36,30,12,36,6,22,0,23,1)),
+    (3,2,(33,11,1)), (3,2,(41,10,1)),
+    (3,3,(32,14,36,1)),
+    (3,4,(25,1,22,9,1)),
+    (3,7,(12,13,41,4,25,0,22,1)),
+    (7,6,(37,28,1)), (7,6,(37,28,1)),
+])
+print("Verified every nonzero critical-value orbit and the unique extra collision.")
