@@ -206,3 +206,9 @@
 - [椭圆积双有理像的 Kummer 平移边界缺陷界](notes/2026-12-21-weil-birational-seed-kummer-boundary-defect.md)：新界计入同支与异支局部相交；范数 7 时任一标记对至多一个分支、共同标记分支至多三个，且定义在 F43 的种子正规化至多三个有理点。该分支未完全排除。
 
 - [单一 Fermat 线性平面路线的导数分类](notes/2026-12-21-weil-single-fermat-plane-conductor-classification.md)：在允许混用同源字符轨道和不同有效模数的情况下，精确枚举只留下导数对 (7,7) 与 (9,3)。原导数 21 有独立的模 3 三角矛盾；此路线因此不能替代原模型的混合种子。
+
+- [原 Picard 模型双有理范数 7 的短椭圆映射](notes/2026-12-21-weil-birational-norm-seven-short-elliptic-maps.md)：整坐标变换给出 7 次和 14 次椭圆映射；共同标记分支至多两个，且必须落在同一 14 次纤维。两个部分像的算术亏格均恰为 42，给出正规化亏格上界，未排除非对称种子。
+
+- [Klein 六次曲线的属二四次商：12 个目标筛选](notes/2026-12-21-weil-klein-sextic-quartic-genus-two-target-sieve.md)：排除目标的导数 3 椭圆等源因子；相应 S4 目标的主极化 Jacobian 至多 12 类，分别迫使原曲线有 8 次或 12 次最优椭圆映射。未判定四次商是否存在。
+
+- [原导数 21 的三种 Fermat 曲面除子乘积构造](notes/2026-12-21-weil-conductor-21-fermat-divisor-product-routes.md)：原六元字符有三种普通 3+3 分解，其两侧全部 Galois 共轭均为 (1,1)，可用两条代数除子之积转移非零源字符。尚无低次数除子方程或更低次数的 Weil 像。
