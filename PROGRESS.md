@@ -138,3 +138,5 @@
 - [三次闭点型的三条源边全部横截](notes/2026-12-21-weil-klein-sextic-cremona-cyclic-transverse-source.md)：9510 次剩余四次式判别式在素域六次部分只剩 21 个六次因子；所有根都使三个基点共线，不能是合法基三角形。加上此前端点相切的排除，覆盖三次闭点型的全部源边切触（不是全部候选）。
 
 - [再排除七种二次共轭 Kummer 对合族](notes/2026-12-21-weil-klein-sextic-cremona-seven-more-involutions.md)：133,056 个原始候选中 76 个共线；132,980 个非共线矩阵均满秩。与此前三种合计排除十种对合族；未完成一般非分裂情形，显式曲面次数仍为 449,064。
+
+- [二次共轭基点的有理源边也必横截](notes/2026-12-21-weil-klein-sextic-cremona-quadratic-transverse-rational-side.md)：81,438 个二次 Kummer 共轭点对中只找到 30 对有剩余切触；对其完成 41,628 个非共线有理锚点秩检验，全部满秩。故 $1+2$ 型只剩两条非有理源边可能在端点外相切；一般非分裂构型仍开放。
