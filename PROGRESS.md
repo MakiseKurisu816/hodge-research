@@ -98,3 +98,5 @@
 - [三次商的解消与正规化约束](notes/2026-12-21-weil-klein-sextic-triple-resolution-and-normalization.md)：亏格 3 的三次网必须沿 Klein 六次曲线作六次简单吹起，至少一个中心是无穷邻近点；亏格 4 的九次曲面可抬到两个三次方程的完全交，原曲面的导子除子恰含两倍 Klein 曲线，余下一条六次除子。尚未排除这两类。
 
 - [排除亏格 3 的非伽罗瓦三次种子](notes/2026-12-21-weil-klein-sextic-genus-three-nongalois-exclusion.md)：三个全分歧点只留下横截线与切线三角形；前者给出次数 9 与至多 6 的矛盾，后者的三次曲线网被迫具有循环对称。旋转阶 3 现在只剩非超椭圆亏格 4，尚无更低次数见证。
+
+- [二面体种子的节点、亏格零筛选及谱导子](notes/2026-12-21-weil-klein-sextic-dihedral-nodes-and-spectral-conductor.md)：双次数 (2,2) 只在满旋转分歧处有普通节点；底曲线为有理曲线时，旋转阶只剩 9、15、21。另给出亏格 4 候选的剩余导子六次方程，并证明该六次曲线不可能光滑；仍未排除奇异情形。
