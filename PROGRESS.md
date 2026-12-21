@@ -198,3 +198,9 @@
 - [平面六次曲线的属三四次商排除](notes/2026-12-21-plane-sextic-no-quartic-nonhyperelliptic-genus-three.md)：任意光滑平面六次曲线在特征零或大于 9 时，不存在任何属三四次商（含超椭圆目标及一个三重分歧点的情形）。典范三次曲线网迫使剩余成分集中在一条直线，再由例外簇系数矛盾排除；超椭圆目标由二次曲线束排除；Klein 六次曲线的属三情形不再需要单独枚举。
 
 - [Shioda 七次模型上的显式 1,890 次 Weil 曲面](notes/2026-12-21-weil-shioda-degree-seven-cross-plane-1890.md)：Fermat 七次交叉平面经三条曲线商与 Klein 四次曲线的循环椭圆商，得到几何整像；泛次数为 147，三倍积主极化下次数恰为 1,890。该模型的代数性是已知结果。
+
+- [七次 Shioda 见证在指定对应族中的最小性](notes/2026-12-21-weil-shioda-1890-correspondence-minimum.md)：用两条候选非正规曲线与 7 挠点证明 Jacobian 像的平移稳定子平凡；再排除椭圆对应合并两个分支。任意三维因子同源、椭圆曲线对应及整极化下最小仍是 1,890，仅限本构造族。
+
+- [排除原 Picard 模型椭圆积七次像的相位对齐三分裂](notes/2026-12-21-weil-aligned-order-three-split-exclusion.md)：范数分成三类；最后的乘积类从九个等价标记构型约到一个双线性除子，模 43 的精确余式证明它光滑属十，与分裂后算术亏格四矛盾。
+
+- [椭圆积双有理像的 Kummer 平移边界缺陷界](notes/2026-12-21-weil-birational-seed-kummer-boundary-defect.md)：新界计入同支与异支局部相交；范数 7 时任一标记对至多一个分支、共同标记分支至多三个，且定义在 F43 的种子正规化至多三个有理点。该分支未完全排除。
