@@ -40,7 +40,7 @@ Take \(t\) for \(S\) in the usual Kummer chart \(w^{21}=6t(1-t)^4\). Test separa
 \]
 All are equations for an order-two transformation; each preserves its solution set under \(t\mapsto t^q\). For each relation we keep one representative of each degree-two \(t\)-orbit with soluble Kummer equation. There are exactly **40** such pairs per relation. For a fixed nonvertex anchor the deck action does not fix it, so we test **all** 21 possible roots \(w\); it would not be valid to keep only one. By the order-63 automorphism action we need the 22 nonvertex \(\mathbb F_q\)-rational anchors from the previous split-base census.
 
-For any anchor, the cubic \(4P\) jet kernel is six-dimensional: the earlier canonical rank ten at the same point implies that its first four jet rows are independent. Evaluate this six-dimensional space at the conjugate pair using two jets at \(S\) and four at \(T\). Full rank rules out the needed common rank drop at the two conjugate centers. This gives **55,440** tests before collinearity, **32** collinear eliminations, and **55,408** rank-six matrices. No triple remains in any of the three coordinate families.
+For any anchor, the cubic \(4P\) jet kernel is six-dimensional: the earlier canonical rank ten at the same point implies that its first four jet rows are independent. Evaluate this six-dimensional space at the conjugate pair using two jets at \(S\) and four at \(T\). Full rank rules out the needed common rank drop at the two conjugate centers. This gives **55,440** tests before collinearity, of which **32** are collinear. Among the other **55,408** tests, **55,406** matrices have rank six, and two have rank five. In each of the latter, the three full shortened ranks are \((10,9,9)\) (rational anchor first), and the canonical \(3,3,3\) jet matrix has rank nine. Thus \(h^0(3R)=1\), and the rational anchor's direction coefficient \(d=f-2g+h\) is constant. As in the [split-center exclusion](2026-12-21-weil-klein-sextic-cremona-split-centers-exclusion.md), the mixed bounds imply \(f-h\in H^0(3R)\), hence also constant. The determinant \(4(fh-g^2)=-(f-h)^2+2d(f+h)-d^2\) has pole order at most four at the rational anchor, giving at least a double zero after the local determinant normalization. Both exceptions therefore fail reduced branching. No triple remains in any of the three coordinate families.
 
 ## A partition of the remaining quadratic Kummer parameters
 
@@ -78,7 +78,7 @@ for(const [i,h,B,C] of h3){const a=mul(pow(w,h),L[i]);for(let n=0;n<len;n++){let
 const elim=Z=>{const l=Z[0].length,p=[];let j=0;for(let c=0;c<l&&j<Z.length;c++){let k=j;while(k<Z.length&&!Z[k][c])k++;if(k===Z.length)continue;[Z[j],Z[k]]=[Z[k],Z[j]];const v=inv(Z[j][c]);for(let b=c;b<l;b++) Z[j][b]=mul(Z[j][b],v);for(k=0;k<Z.length;k++)if(k!==j&&Z[k][c]){const z=Z[k][c];for(let b=c;b<l;b++)Z[k][b]=sub(Z[k][b],mul(z,Z[j][b]));}p.push(c);j++;}return p;};
 const free=Z=>{let l=Z[0].length,p=elim(Z);return Array.from({length:l},(_,i)=>i).filter(i=>!p.includes(i)).map(i=>Array.from({length:l},(_,j)=>i===j?1:p.includes(j)?neg(Z[p.indexOf(j)][i]):0));};
 const anchors=[[1,1180,984],[1,286,1426],[1,60,534],[1,161,1369],[1,1390,985],[1,643,672],[1,974,57],[1,817,370],[1,1378,697],[1,1444,267],[1,824,1286],[1,367,84],[1,925,666],[1,531,1127],[1,1417,487],[1,837,1588],[1,649,43],[1,360,579],[1,772,1263],[1,694,768],[1,1590,1068],[1,1559,882]];
-const basis=anchors.map(([x,y,z])=>{const w=inv(z),t=sub(1,mul(pow(w,4),inv(x)));return free(jets(t,w,4));});
+const basis=anchors.map(([x,y,z])=>{const w=mul(y,inv(z)),t=sub(1,mul(mul(pow(w,4),y),inv(x)));return free(jets(t,w,4));});
 const evalf=(f,J)=>J.reduce((u,v,i)=>add(u,mul(v,f[i])),0);
 function transpositions() {
 let pairs=[0,0,0],raw=0,collinear=0,full=0,bad=[],multi=0,rawspecial=[],Tseen=new Set();for(let t=K;t<M2;t++){
@@ -87,7 +87,12 @@ let pairs=[0,0,0],raw=0,collinear=0,full=0,bad=[],multi=0,rawspecial=[],Tseen=ne
  const w0=root.get(mul(mul(6,t),pow(sub(1,t),4)));if(w0===undefined)continue;flags.forEach((f,i)=>{if(f)pairs[i]++;});if(flags.filter(x=>x).length!==1)multi++;
  for(const z of zeta){const w=mul(w0,z),W=pack(c0(w),Neg[c1(w)]),x=mul(pow(w,4),inv(sub(1,t))),v=inv(w),X=mul(pow(W,4),inv(sub(1,T))),V=inv(W);const C=sub(V,v),D=sub(mul(v,X),mul(x,V)),E=sub(x,X);const J=[...jets(t,w,2),...jets(T,W,4)];
  for(let j=0;j<anchors.length;j++){raw++;const [p,y,z]=anchors[j];if(!add(add(mul(C,p),mul(D,y)),mul(E,z))){collinear++;continue;}
-  const pvt=elim(J.map(r=>basis[j].map(f=>evalf(f,r))));if(pvt.length!==6)bad.push([t,w,j,pvt.length]);else full++;
+  const pvt=elim(J.map(r=>basis[j].map(f=>evalf(f,r))));if(pvt.length!==6){
+   const points=[anchors[j],[x,1,v],[X,1,V]];
+   const local=([x,y,z],len)=>{const w=mul(y,inv(z)),t=sub(1,mul(mul(pow(w,4),y),inv(x)));return jets(t,w,len);};
+   const rr=[[2,4,4],[4,2,4],[4,4,2],[3,3,3]].map(L=>elim(points.flatMap((p,i)=>local(p,L[i]))).length);
+   bad.push([t,w,j,pvt.length,rr]);
+  }else full++;
  }}
 }
 return {pairs,raw,collinear,full,bad,multi};
@@ -98,6 +103,6 @@ function commonApex() {
 }
 const t=transpositions(),p=commonApex();
 console.log(t,p);
-if(t.pairs.join()!=='40,40,40'||t.raw!==55440||t.collinear!==32||t.full!==55408||t.bad.length) throw Error('transposition census mismatch');
+if(t.pairs.join()!=='40,40,40'||t.raw!==55440||t.collinear!==32||t.full!==55406||t.bad.length!==2||t.bad.some(z=>z[3]!==5||z[4].join()!=='10,9,9,9')) throw Error('transposition census mismatch');
 if(p.tested!==81438||p.crossZero||p.onQ!==36||p.vertex||p.collinear||p.jetsPass!==36||p.bad.length) throw Error('common apex census mismatch');
 ```
