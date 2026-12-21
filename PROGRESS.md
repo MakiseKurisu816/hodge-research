@@ -230,3 +230,7 @@
 - [特殊平移的内层基点精确扣除](notes/2026-12-22-weil-nested-special-translation-inner-basepoints.md)：每个内层仅一个对齐平移，441 对简单基点令移动交数从 5292 降至 4851；未核定该特殊曲线的分量或最终 Weil 像次数。
 
 - [除子路线的 Rosati 反线性精确判据](notes/2026-12-22-weil-rosati-antilinear-divisor-criterion.md)：极端 Weil 投影可由除子代数获得，当且仅当存在 Rosati 自伴的虚二次域反线性同源；正向可取实际完全交，反向刻画只使用除子对应和阿贝尔同态的构造障碍。
+
+- [范数 7 分支排除二次曲线与退化线性协同](notes/2026-12-22-weil-norm-seven-no-conic-hilbert-burch.md)：特征零及 43 下，指定七次椭圆方向在 W5 中无平移，故排除 W7 的二次曲线型；范数 7 的整对应只剩满秩线性协同的 Hilbert–Burch 形。无共同标记分支；最多一条截面跳跃纤维，无跳跃则至少两处协同退化。仍未排除非标准平移。
+
+- [标准七次椭圆拉回在 W7 平移参数中的孤立性](notes/2026-12-22-weil-standard-elliptic-pullback-isolated-in-w7.md)：混合横向系数在二阶被极点排除，单一方向在三阶于两处标记点要求相反的系数。适用于特征零和 43，只排除穿过标准点的移动族，不排除别处孤立平移。
