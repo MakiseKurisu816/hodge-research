@@ -96,3 +96,5 @@
 - [非超椭圆三次商的精确约束](notes/2026-12-21-weil-klein-sextic-nonhyperelliptic-triple-constraints.md)：亏格 3、4 的共线纤维除子长度分别为 3、6（计重数）；亏格 4 排除三次曲面模型，只剩九次曲面的双有理正规化。亏格 3 化为无公共因子的平面三次曲线网检验，两类均未完全排除。
 
 - [三次商的解消与正规化约束](notes/2026-12-21-weil-klein-sextic-triple-resolution-and-normalization.md)：亏格 3 的三次网必须沿 Klein 六次曲线作六次简单吹起，至少一个中心是无穷邻近点；亏格 4 的九次曲面可抬到两个三次方程的完全交，原曲面的导子除子恰含两倍 Klein 曲线，余下一条六次除子。尚未排除这两类。
+
+- [排除亏格 3 的非伽罗瓦三次种子](notes/2026-12-21-weil-klein-sextic-genus-three-nongalois-exclusion.md)：三个全分歧点只留下横截线与切线三角形；前者给出次数 9 与至多 6 的矛盾，后者的三次曲线网被迫具有循环对称。旋转阶 3 现在只剩非超椭圆亏格 4，尚无更低次数见证。
