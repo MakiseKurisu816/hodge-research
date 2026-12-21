@@ -225,7 +225,7 @@
 
 - [闭合双层 Fermat 一般族的最终精确次数](notes/2026-12-22-weil-nested-target-exact-degree.md)：固定中心后，任一非恒等卫星模式会诱导次数至多四的非恒定平面轨迹，而内层幂像曲线次数至少十二。排除所有额外置换和交换；次数恰为 509,238,576。特殊平移不在证明范围内，原 32,076 次见证不变。
 
-- [范数 7 双有理分支的稳定丛截面筛选](notes/2026-12-22-weil-birational-norm-seven-section-obstruction.md)：候选必须来自非拉回且不稳定于甲板群的次数 7 线丛平移；三处全分歧的 Vandermonde 行列式给出秩 2 / 3 的饱和约束。复数域上结合平面七点后定律和 Fourier 变换进一步只剩秩 3，给定线丛时至多一个兼容除子。仍不排除该分支。
+- [范数 7 双有理分支的稳定丛截面筛选](notes/2026-12-22-weil-birational-norm-seven-section-obstruction.md)：候选必须来自非拉回且不稳定于甲板群的次数 7 线丛平移；三处全分歧的 Vandermonde 行列式给出秩 2 / 3 的饱和约束。复数域及特征 43 下结合平面七点后定律、典范割线排除和 Fourier 变换只剩秩 3；给定线丛时至多一个兼容除子。剩余候选还须满足 XYZ 对偶条件；未排除该分支。
 
 - [特殊平移的内层基点精确扣除](notes/2026-12-22-weil-nested-special-translation-inner-basepoints.md)：每个内层仅一个对齐平移，441 对简单基点令移动交数从 5292 降至 4851；未核定该特殊曲线的分量或最终 Weil 像次数。
 
