@@ -242,3 +242,7 @@
 - [范数 7 的标记交数与 Frobenius 下降代价](notes/2026-12-22-weil-norm-seven-marked-ramification-and-descent.md)：交叉分歧或多支交叠会降低算术亏格上界；不降至 F43 时 Frobenius 奇块的 Rosati 迹至少 13，下降时三处标记纤维必为惯性三次点。
 
 - [固定几何源的 Weil 杯积判据与有限选相](notes/2026-12-22-weil-fixed-source-cup-product-test.md)：用实际源的杯积而非 Hodge 维数判定选映射能否取得非零 Weil 投影；已知非零四线性项时八个带符号组合足够，指定 Fermat 源可预选 48 个相位。
+
+- [范数 7 的全 Jacobian 余除子筛选](notes/2026-12-22-weil-norm-seven-full-jacobian-residues.md)：35 个三行子式共享精确标记零因子；一个余除子确定其余全部 Jacobian 线类，五类轨道可分别检验。几何上余次数至少三；在 F43 上用不交三元组与平面六次线截面排除余次数三，故只剩四、五次，首轮最多 7,293,141 个轨道。未运行全目录筛选。
+
+- [W7 完整椭圆陪集的维数上界](notes/2026-12-22-weil-w7-residue-intersection-dimension.md)：两种步长的循环子式归入不同的有效除子像，通过椭圆补极化证明正秩二、三、四层维数分别至多三、四、二；全体标签维数至多四，非标准标签仍未排除。
