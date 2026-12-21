@@ -214,3 +214,7 @@
 - [原导数 21 的三种 Fermat 曲面除子乘积构造](notes/2026-12-21-weil-conductor-21-fermat-divisor-product-routes.md)：原六元字符有三种普通 3+3 分解，其两侧全部 Galois 共轭均为 (1,1)，可用两条代数除子之积转移非零源字符。尚无低次数除子方程或更低次数的 Weil 像。
 
 - [原导数 21 的显式双层 Fermat 源构造](notes/2026-12-21-weil-conductor-21-explicit-nested-star-source.md)：两条次数 6 的椭圆映射有同一 j=-3375；拉回椭圆对角线，先各做一次内层对应，再做外层 Shioda–Katsura 对应，给出可写方程的非零源候选。Fermat 四维簇上的源次数上界为 56,010,528；尚未算最终 Weil 像的次数，不是对 32,076 的改进。
+
+- [一般平移双层 Fermat 源的精确次数](notes/2026-12-21-weil-nested-fermat-exact-source-degree.md)：两条内层曲线均为 5,292 次；扣除外层基点，再除以三阶相位，源曲面恰为 9,335,088 次。最后 Kummer 拉回为 9,261 次、几何整；固定中心且不交换、不置换的泛纤维有 453,789 点。
+
+- [一般平移双层构造不能改进 32,076](notes/2026-12-21-weil-nested-target-intersections-and-degree-range.md)：完成六个超平面交数及极化分子，排除不置换的额外交换。最终度数仅有 509,238,576、254,619,288、169,746,192、84,873,096 四种候选；尚未确定究竟是哪一个。特殊平移未纳入下界。
