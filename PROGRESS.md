@@ -204,3 +204,5 @@
 - [排除原 Picard 模型椭圆积七次像的相位对齐三分裂](notes/2026-12-21-weil-aligned-order-three-split-exclusion.md)：范数分成三类；最后的乘积类从九个等价标记构型约到一个双线性除子，模 43 的精确余式证明它光滑属十，与分裂后算术亏格四矛盾。
 
 - [椭圆积双有理像的 Kummer 平移边界缺陷界](notes/2026-12-21-weil-birational-seed-kummer-boundary-defect.md)：新界计入同支与异支局部相交；范数 7 时任一标记对至多一个分支、共同标记分支至多三个，且定义在 F43 的种子正规化至多三个有理点。该分支未完全排除。
+
+- [单一 Fermat 线性平面路线的导数分类](notes/2026-12-21-weil-single-fermat-plane-conductor-classification.md)：在允许混用同源字符轨道和不同有效模数的情况下，精确枚举只留下导数对 (7,7) 与 (9,3)。原导数 21 有独立的模 3 三角矛盾；此路线因此不能替代原模型的混合种子。

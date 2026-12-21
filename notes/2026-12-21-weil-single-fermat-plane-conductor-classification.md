@@ -1,0 +1,31 @@
+# Conductor obstruction for one linear Fermat plane
+
+Work over \(\mathbb C\). Consider the cross-paired Fermat construction where the three satellite curves all map to the same simple CM threefold \(B\), and the center maps to a CM elliptic curve \(E\) whose quadratic field is embedded in \(\operatorname{End}^0 B\). In this template a single linear plane on a Fermat fourfold is used before the star substitution. Allow any satellite permutation, any diagonal phases, and different effective Fermat character levels and distinct isogenous Fermat character orbits on the three satellites. **A term in the Weil pairing can survive only for minimal CM field conductor pairs \((7,7)\) and \((9,3)\).** Both pairs admit the explicit witnesses already constructed. This is a classification of this template, not of general algebraic correspondences or general Weil witnesses.
+
+In particular, the original Picard threefold with CM conductor 21 cannot be reached by this single-plane route, including mixtures of different isogenous Fermat character orbits. The independent mod-3 proof below does not require trusting the full census for this consequence.
+
+## The three-cycle matching test
+
+Write the six plane coordinates as restrictions of linear forms. For Fermat degree \(n\ge5\), the \(n\)-th powers of at most six pairwise nonproportional linear forms are linearly independent: degree-\(n\) forms on the dual projective plane separate up to \(n+1\) distinct points by products of separating hyperplanes, then use the characteristic-zero duality with powers. The Fermat relation \(\sum\ell_i^n=0\) thus requires each proportionality group to have at least two nonzero forms. A genuine plane needs three groups to span its coordinate forms. Consequently all six coordinates occur, in three complementary pairs. The range \(n<5\) cannot supply a simple dimension-three Fermat factor. In this form the complementary character condition follows from the diagonal symmetries or the [linear-cycle period formula](https://arxiv.org/abs/1705.00084).
+
+Each satellite character is a triple of nonzero exponents summing to zero. Its two plane slots cannot pair internally, because their sum is the negative of the nonzero omitted exponent. Thus the three pairings form a triangle, with one character slot at each end of each edge. Order each pair as \((a_i,b_i)\) so complements are \(b_i+a_{i+1}=0\) in cyclic order, using a common modulus. The center character is represented by \((a_i+b_i)_{i=1}^3\); the sign here is opposite to the omitted satellite weights. For the Weil wedge to be nonzero, the three satellite labels must represent distinct embeddings of the simple sextic CM field, all above the same embedding of the quadratic field of the center.
+
+## Finite catalogue and independent counts
+
+For a primitive triple \(\beta\) modulo \(d\), form its holomorphic half \(H\) of the units (the three positive residues sum to \(d\)), and its stabilizer \(W\) under multiplication by units. By [Aoki, *Simple factors of the Jacobian of a Fermat curve*, Theorems 0.2 and 1.6 and Corollary 1.7](https://archive.mpim-bonn.mpg.de/id/eprint/1240/1/preprint_1989_82.pdf), the dimension of the simple factor is \(\varphi(d)/(2|W|)\). Outside his explicit finite set of exceptional moduli one has \(|W|\le4\). Thus to get dimension three one needs either an exceptional modulus or \(\varphi(d)\le24\). A nonprimitive character is reduced to its effective modulus first; after matching, inflating all three satellite exponents to the least common multiple of their effective levels is equivalent to matching in any ambient degree. The elliptic center is tested directly at the modulus obtained by the same reduction, without applying a dimension-three bound to it.
+
+The [standalone census](../scripts/weil-single-plane-conductor-census.js) uses exactly this finite reduction. The 52 moduli \(d>1\) with \(\varphi(d)\le24\) are enumerated by the prime-power formula for \(\varphi\) (only primes at most 23 occur), then unioned with Aoki's exception set. Of the resulting 55 moduli, 26 pass divisibility by six. Their 12,384 sorted primitive triples give 462 unit-orbits and 27 dimension-three cases. For each, the minimal field conductor \(F\) is the smallest divisor \(F\mid d\) for which the kernel of reduction of units to modulus \(F\) is contained in \(W\). The field is recorded by the actual subgroup reduced modulo \(F\), not by conductor alone. Within each field group the script explicitly finds a multiplier identifying each half with the common CM type. Thus the label of a satellite reflects its embedding after transporting its isogenous factor to that common type; it is not an unadjusted unit at the ambient modulus.
+
+| \(F\) | Satellite orbit count | Closed complementary triangles | With distinct simple-factor labels | Ending with the matching elliptic field and embedding |
+| --- | ---: | ---: | ---: | ---: |
+| 7 | 9 | 3,204 | 2,952 | 288 |
+| 9 | 8 | 3,660 | 3,408 | 420 |
+| 19 | 1 | 0 | 0 | 0 |
+| 21 | 2 | 0 | 0 | 0 |
+| 28 | 3 | 864 | 0 | 0 |
+| 36 | 3 | 864 | 0 | 0 |
+| 39 | 1 | 0 | 0 | 0 |
+
+These counts refer to ordered character-slot choices including repeated values in distinct slots, not distinct geometric planes. For \(F=7\) the quadratic minimal conductor is seven and the sorted satellite effective triples are \((7,7,7),(14,14,14),(14,42,42)\). For \(F=9\) the quadratic minimal conductor is three and the effective triples are \((9,9,9),(9,18,18),(18,18,18)\). The pairs really occur: see the [degree-1,890 conductor-seven construction](2026-12-21-weil-shioda-degree-seven-cross-plane-1890.md) and the [degree-1,782 conductor-nine construction](2026-12-21-weil-zeta9-picard-cross-plane-degree-1782.md). Here both ambient abelian varieties are fourfolds; the conductors refer to their fields.
+
+For \(F=21\), the two satellite catalogue entries, inflated to modulus 42, are \((2,14,26)\) and \((1,13,28)\) modulo 42. The three entries in each triple are congruent modulo three, all nonzero, and this property survives phase relabeling by units and all slot permutations. Each complementary edge would require opposite mod-three residues on its endpoints. Three vertices with two possible nonzero residues cannot alternate around a triangle. This blocks the conductor-21 case before any center or CM embedding filter.
