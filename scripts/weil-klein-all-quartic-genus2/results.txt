@@ -1,0 +1,21 @@
+[spectrum.py]
+trace: number of character lines {12: 12, -12: 6, 5: 2}
+Every conjugate product is 43.
+Frobenius square: (T^2-58T+1849)^9 * (T^2+61T+1849)
+[primary.cpp]
+Macaulay rank 14: 21
+Macaulay rank 15: 56099
+chart changed: 28
+line rank 5: 1
+line rank 6: 54295
+nondegenerate W: 56120
+remaining: 0
+square W: 24
+square base: 0
+zero W: 1
+[independent.cpp]
+lines 162712, kernels of dimension 1 and 2: 162709 3
+zero W 3, double root away from F 72, regular 168184
+rank 14: 63
+rank 15: 168121
+all regular candidates excluded by an explicit constant pivot
