@@ -234,3 +234,11 @@
 - [范数 7 分支排除二次曲线与退化线性协同](notes/2026-12-22-weil-norm-seven-no-conic-hilbert-burch.md)：特征零及 43 下，指定七次椭圆方向在 W5 中无平移，故排除 W7 的二次曲线型；范数 7 的整对应只剩满秩线性协同的 Hilbert–Burch 形。无共同标记分支；最多一条截面跳跃纤维，无跳跃则至少两处协同退化。仍未排除非标准平移。
 
 - [标准七次椭圆拉回在 W7 平移参数中的孤立性](notes/2026-12-22-weil-standard-elliptic-pullback-isolated-in-w7.md)：混合横向系数在二阶被极点排除，单一方向在三阶于两处标记点要求相反的系数。适用于特征零和 43，只排除穿过标准点的移动族，不排除别处孤立平移。
+
+- [范数 7 的等差三子式与有限域候选筛选](notes/2026-12-22-weil-norm-seven-arithmetic-progression-residues.md)：三个可逆的圆分算子将候选限制在同一 W5 投影的三个逆像交集；在 F43 定义的分支可从 51,217,908 个有效五次除子生成首批标签，尚未执行交集枚举。
+
+- [W7 椭圆平移的全局 theta 界](notes/2026-12-22-weil-w7-elliptic-translate-global-bound.md)：八点即可检验一整个陪集；theta 交切给孤立标签至多 86,400，结合甲板自由轨道收紧为 86,395。不是对非标准平移的排除。
+
+- [范数 7 的标记交数与 Frobenius 下降代价](notes/2026-12-22-weil-norm-seven-marked-ramification-and-descent.md)：交叉分歧或多支交叠会降低算术亏格上界；不降至 F43 时 Frobenius 奇块的 Rosati 迹至少 13，下降时三处标记纤维必为惯性三次点。
+
+- [固定几何源的 Weil 杯积判据与有限选相](notes/2026-12-22-weil-fixed-source-cup-product-test.md)：用实际源的杯积而非 Hodge 维数判定选映射能否取得非零 Weil 投影；已知非零四线性项时八个带符号组合足够，指定 Fermat 源可预选 48 个相位。
