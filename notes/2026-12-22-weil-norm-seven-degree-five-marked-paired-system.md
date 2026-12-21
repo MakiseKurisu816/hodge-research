@@ -1,0 +1,15 @@
+# A ramified moving degree-ten system in the degree-five norm-seven branch
+
+Use the [off-mark degree-five residues](2026-12-22-weil-norm-seven-full-jacobian-residues.md) \(D_I\) of the rank-three norm-seven branch. The base characteristic is zero or 43. In degree five there is no marked excess: each raw minor vanishes at each mark to order exactly three and its local echelon orders are \(0,1,2\). For each omitted index \(k\) the ten products from disjoint complementary triples among the remaining six rows give sections of the same degree-ten line system \(|Z_k|\) after removing the common factor \(6M\).
+
+**Claim.** Their span has dimension at least three, and the corresponding projective map is ramified at all three marks. Consequently \(h^0(K_Q-Z_k)\ge2\): the residual canonical degree-eight system moves. This provides a geometric test for the remaining degree-five branch; it does not exclude it.
+
+Use local tangent weights \(1,2,4\) for the plane action \((X,Y,Z)\mapsto(X,\zeta^5Y,\zeta Z)\) at the three coordinate vertices. For example at \(X=1\) a local parameter is \(Z/X\), at \(Y=1\) it is \(X/Y\), and at \(Z=1\) it is \(Y/Z\). At each mark choose echelon generators with orders \(0,1,2\) in an equivariant parameter. For any six rows, the product of two leading three-row factors with that row multiset has the same frame and leading coefficient factors, up to the actual Fourier determinants and an overall common nonzero scalar. Thus at \(k=0\), choose the products with first triples \(123,124,125\) and complementary triples in \(123456\). After stripping the common mark orders, the matrix of evaluations at the three marks, modulo 43 at \(\zeta=4\), is up to nonsingular row scalings
+\[
+ \begin{pmatrix}25&36&24\\10&36&30\\16&36&39\end{pmatrix}
+\]
+with determinant \(7\) modulo 43. The entry for tangent weight \(b\) and triple \(I\) is the product of the Vandermonde factors on \((4^{bi})_{i\in I}\) and on the complementary triple in \(123456\). This finite check also certifies characteristic zero by reduction of the cyclotomic determinant. Deck symmetry gives the assertion at every omitted index.
+
+For the first-order expansion after removing the marked orders, the only nonzero one-step correction in the determinant replaces exponent \(2\) by \(3\): incrementing exponent 0 or 1 would repeat an exponent. The ratio of the \(0,1,3\) alternant to the \(0,1,2\) alternant is the sum of the three row phases. Thus for a paired product the relative first-order coefficient is a fixed constant times the sum of all six phases, independent of the partition. Local frame factors are also common to every product. The coefficient vector of first derivatives is therefore proportional to the value vector; all projective ratios have derivative zero at the mark. The value vector does not vanish there. This remains true if the paired linear system has base points elsewhere.
+
+Finally Riemann–Roch on the genus-ten curve gives \(h^0(K_Q-Z_k)=h^0(Z_k)-1\), so the degree-eight residual system has at least two sections. It is not enough to verify merely the existence of one residual cubic complement.

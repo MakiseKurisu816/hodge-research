@@ -254,3 +254,7 @@
 - [W7：几何排除正秩四层](notes/2026-12-22-weil-w7-rank-exclusion-and-residue-degrees.md)：不变线丛的特征线与单极点阻碍排除秩四；无需整对应假设的秩三余次数仍只剩四、五，秩二只剩三、四。
 
 - [范数 7 的椭圆坐标筛](notes/2026-12-22-weil-norm-seven-elliptic-coordinate-sieve.md)：两个显式椭圆商把 F43 的 Jacobian 筛化为可算椭圆群坐标；完整联合映射的核恰是七点，在标记外四、五次有效类之间无碰撞。正命中仍须精确核验，尚未运行目录。
+
+- [完整枚举排除范数 7 素域四次余除子](notes/2026-12-22-weil-norm-seven-prime-degree-four-exclusion.md)：枚举全部 1,095,570 个四次有效余除子，得 1,094,184 个不同椭圆标签；三个必要检验后剩 1,911、42、0。素域只剩五次；二次扩域四次不受此次排除。
+
+- [五次余除子的十次配对线系](notes/2026-12-22-weil-norm-seven-degree-five-marked-paired-system.md)：三处标记点的 Fourier 评价行列式非零，配对截面至少三维，且诱导映射在三个标记点分歧；八次典范余线系必须移动。
