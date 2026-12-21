@@ -94,3 +94,5 @@
 - [Klein 六次曲线排除三次超椭圆商](notes/2026-12-21-weil-klein-sextic-hyperelliptic-exclusion.md)：精确枚举 63 条偶交线，证明至多三条共点；另给出亏格二的独立模 43 多项式证书。双次数 (2,2) 的旋转阶 3 情形只剩非超椭圆亏格 3 或 4，尚未构造更小见证。
 
 - [非超椭圆三次商的精确约束](notes/2026-12-21-weil-klein-sextic-nonhyperelliptic-triple-constraints.md)：亏格 3、4 的共线纤维除子长度分别为 3、6（计重数）；亏格 4 排除三次曲面模型，只剩九次曲面的双有理正规化。亏格 3 化为无公共因子的平面三次曲线网检验，两类均未完全排除。
+
+- [三次商的解消与正规化约束](notes/2026-12-21-weil-klein-sextic-triple-resolution-and-normalization.md)：亏格 3 的三次网必须沿 Klein 六次曲线作六次简单吹起，至少一个中心是无穷邻近点；亏格 4 的九次曲面可抬到两个三次方程的完全交，原曲面的导子除子恰含两倍 Klein 曲线，余下一条六次除子。尚未排除这两类。
