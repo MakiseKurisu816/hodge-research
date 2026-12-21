@@ -1,0 +1,41 @@
+# Exact degree for the two nonzero-phase candidates
+
+On the designated characteristic-\(43\) twisted model, the [non-Galois seed construction](2026-12-21-weil-non-galois-seed-surface-bound-64152.md) in fact yields **exact degree \(64{,}152\)** for at least one of the two phase choices \(m=1,2\). We do not distinguish which of these two phases is successful. The unshifted candidate \(m=0\), if its Weil projection is nonzero, has exact degree \(32{,}076\); its nonvanishing is not proved here.
+
+## 1. The seed itself is smooth, so its trace is exact
+
+Write \(a=xy,\ b=uv_2\), and put \(r=-xu\) as in the [elliptic construction](2026-12-21-weil-klein-sextic-non-galois-genus-40-mixed-seed.md). Then \(ab=r(r+1)\) and
+\[
+ 6r(a+b)=36+22r+37r^2+r^3 .
+\]
+Set \(q_2(r)=r^2+33r+14\) and \(z_0=6r(a-b)/q_2(r)\) in the normalized quotient field. The factored discriminant gives \(z_0^2=r^2+8r+11\), so \(s=z_0+r+4\) is a rational parameter with
+\[
+ r=(s-38/s)/2-4 .
+\]
+Swapping the elliptic factors sends \(s\) to \(5/s\). Away from \(r=0,-1,\infty\) the normalization of the original elliptic-product curve is an étale cubic lift, \(y^3=a(6-a)/6\), of the double-cover equation in \(r,a,b\). The original equation there has exactly two ordinary nodes before the cubic lift, at the two simple roots of \(q_2\), where the remaining quadratic discriminant is nonzero. Indeed the multiplicity-two factor has simple roots disjoint from \(0,-1\) and from \(9+30r+36r^2\), and normalizing separates the two branches. On this open set \(a\) and \(6-a\) cannot vanish, by the product relations, so the cubic is étale. Thus \(D\) has six ordinary nodes there and no other singularities; the six boundary pairs are smooth as previously proved.
+
+Write \(\theta=h_y/h_x\) for the ratio of the two seventh-power equations, and
+\[
+ h(s)=\frac{(s-25)(s-1)}{s^2(s-26)(s-5)} .
+\]
+The three pairs of boundary values \(s=(25,26),(1,5),(\infty,0)\) lie above \(r=0,-1,\infty\), respectively. The orders of \(\theta\) on the six points of \(D^\nu\) in that order are \(7,-7,7,-7,14,-14\), from the same marked-fiber valuations. The functions \(\theta^3\) and \(h^7\) therefore have equal divisors on \(D^\nu\); swapping sends each to its inverse, so their ratio is \(\pm1\). Replacing \(h\) by \(-h\) if necessary, \(\theta^3=h^7\). Hence \(\eta=h^5/\theta^2\) is the seventh root of \(\theta\) with \(\eta(5/s)=\eta(s)^{-1}\) under swap. This gives the symmetric lift.
+
+At a node of \(D\) the two normalization branches have the same \(\theta\) and parameters \(s,5/s\). Their lifts can coincide only if \(h^{10}=1\), while the equality of \(\theta^3\) gives \(h^{14}=1\). This would require \(h^2=1\). The polynomial for \(q_2(r(s))=0\) after clearing the denominator and scaling to monic is \([25,35,32,7,1]\), in order of ascending powers. The numerator of \(h^2-1\) is \([23,33,38,34,0,19,26,19,42]\). Applying the Euclidean algorithm in \(\mathbb F_{43}[s]\) yields remainders \([16,35,10,13],[27,3,38],[33,23],[35]\). Thus no node survives on the lift. Away from the boundary the two Fermat-base elliptic Kummer maps \(Q\to E\) are étale, so the lift is smooth there. At a boundary point the local indices of \(D\) are \((2,1)\) or \((1,2)\). In the common totally ramified degree-seven pullback these remain the two indices of the normalized projections to \(Q\); consequently one projection has nonzero derivative. There is only one point above each such pair on the chosen component, so it is smooth also at the boundary. We obtain \(p_a(C_0)=g(C_0)=40\) and \(\operatorname{Tr}(TT^\dagger)=48\).
+
+## 2. The two tests \(m=1,2\) cannot both vanish
+
+For \(j=1,4,16\) use normalized cyclotomic lines in \(H^1(Q)\), and write \(t_j\) for the \(j\to8j\) entry of the new \(T\). The angular coefficients of the [three-candidate test](2026-12-21-weil-non-galois-seed-surface-bound-64152.md) have the form \(a_j=w_jt_j\), where the geometric weights \(w_j\) are fixed for this model. Importantly their squared moduli are equal. This can be checked against the [old symmetric quartic-graph seed](2026-12-21-weil-named-witness-degree-775656.md): its angular coefficients have ratios that are powers of a primitive cube root, so have equal moduli. On normalized primitive cyclotomic lines its three entries each have modulus one. Indeed the cubic quotient's projector onto each orbit-invariant line has a normalized orbit sum with three coefficients of modulus \(1/\sqrt3\), and the graph pull–push is three times the isometry exchanging the two normalized invariant lines. Therefore dividing the old angular coefficients by its entries shows the asserted equality for the \(w_j\). These modulus identities may be calculated after embedding the algebraic coefficients in \(\mathbb C\), using the polarization involution on the CM lines.
+
+Write \(X(m)=(\zeta^{(j-7)m}+\zeta^{-(j-7)m})_{j=1,4,16}\). The triples \(X(1),X(2),X(4)\) cyclically permute the three conjugates of \(x=2\cos(2\pi/7)\); each has sum \(-1\) and distinct triples pair by dot product \(-2\). The common kernel of \(X(1),X(2)\) is thus the span of \(X(4)-2(1,1,1)\). If both tests vanished, the three squared moduli of \(t_j\) would consequently be \(d(x_j-2)^2\) for some positive constant \(d\), where \(x_j\) are the entries of \(X(4)\).
+
+But \(T^2\) on the primitive block acts by an algebraic integer in \(F=\mathbb Q(\zeta_7)^+\): in the rank-one \(\mathbb Q(\zeta_{21})\) model, \(T=c\sigma_8\), so its square is fixed by \(\sigma_8\) and, by self-adjointness, by complex conjugation. Its three real conjugates are precisely \(|t_j|^2\) (up to the same cyclic ordering used above). Thus \(d\) is rational. Since \(N_{F/\mathbb Q}(x-2)=-7\), a rational denominator at any prime other than 7 cannot be cleared by \((x-2)^2\); at the unique prime over 7, its valuation is 2 whereas that of a rational denominator is at least 3. Hence \(d\) is a positive integer. The primitive contribution to \(\operatorname{Tr}(TT^\dagger)\) is then
+\[
+ 4d\operatorname{Tr}_{F/\mathbb Q}((x-2)^2)=84d
+\]
+(the real cubic trace is \(21\)), contradicting total trace \(48\) and positivity on the other blocks. Therefore at least one shifted candidate \(m=1,2\) has nonzero Weil projection.
+
+## 3. Exact generic degree of the successful push
+
+Keep the notation of the [fixed-center generic-fiber proof](2026-12-21-weil-named-witness-exact-degree.md). Its pole calculation excludes every nontrivial satellite permutation and every partial arm swap, using only that the three generic ratios \(p_i^{21}/q_i^{21}\) are pairwise distinct and the two Fermat equations hold. Both facts have been checked for the new seed. The reduction of the Abel image to an unordered triple and the separability argument apply unchanged: a nonzero Weil projection forces the Abel image to be a surface, it avoids the special-degree-three curve and the diagonals generically, and the individual satellite and central covers are étale on dense opens. With the center fixed, the remaining possibilities are the diagonal phases and a possible full arm swap.
+
+On \(Q\times Q\) the full diagonal stabilizer of \(C_0\) is exactly the graph \(b=8a\bmod21\) for exponents \((a,b)\) of \(\delta\). Indeed preservation of the projected elliptic curve first imposes \(a+b=0\bmod3\), a subgroup of 147 pairs. The independent order-seven phase acts transitively on the seven lifts, so the stabilizer has order 21, already furnished by \((1,8)\). Thus every allowable no-swap fixed-center transformation is in the visible group of order \(453{,}789\) computed in the preceding bound. A full swap of the unshifted seed is a genuine additional symmetry. After conjugating a full swap through a shift of the first coordinate by \(m\), the two phases differ by a nonzero \(2m\bmod7\) for \(m=1,2\); the required equality modulo seven for the diagonal stabilizer fails. Hence the exact fixed-center source degree is \(453{,}789\) for successful \(m=1,2\), and would be twice that for successful \(m=0\). The elliptic quotient of the image is exactly degree three as before. The common raw intersection calculation consequently gives exact degree \(64{,}152\) for any successful \(m=1,2\), or \(32{,}076\) if the unshifted test is nonzero. No global lower bound on all Weil witnesses follows.
