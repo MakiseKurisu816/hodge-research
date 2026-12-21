@@ -284,3 +284,7 @@
 - [显式构造真实存在的范数 0 双有理种子](notes/2026-12-22-weil-norm-zero-realized-klein-correspondence.md)：Klein 四次曲线的显式对合错开两条循环三次覆盖的分歧集，构造出亏格 37、双有理到椭圆像的整 (3,3) 对应。特征零及 F43 均成立，不可能排除全部范数 0；该种子的最终 Weil 投影与次数仍待计算。
 
 - [素域范数 0 秩二分类及固定拼接的 Weil 消失](notes/2026-12-22-weil-norm-zero-rank-two-classification-and-vanishing.md)：标记余除子不全相同的秩二情形恰为显式的 147 个对应、三个椭圆像。Fermat 与 Kummer 提升均几何整，但因对应经 Klein 三次商分解，所需全部原始 21 阶分量为零；改相位也不会产生新见证。此结论限指定拼接与推送，32,076 次见证不变。
+
+- [两个范数 0 家族的最终精确次数](notes/2026-12-22-weil-exact-joining-degrees-for-two-norm-zero-families.md)：Klein 家族的 21 个全交换输入得到 224,532 次、其余 126 个得到 449,064 次，但 Weil 投影均为零；旧 R 图种子上任意有非零 Weil 投影的对角相位仍恰为 449,064 次。原 32,076 次见证不变。
+
+- [非循环范数 4 的图交数预算](notes/2026-12-22-weil-norm-four-s3-graph-intersection-budget.md)：Rosati 迹和六条非恒等甲板图给出原对应算术亏格上界 60（此前单侧像上界 63）；标记分歧还给出 (63-3M)。双非循环分支尚未排除。
