@@ -1,0 +1,43 @@
+# Nonsplit Weil families over Q(sqrt(-11)) and Q(sqrt(-19)) from finite Weil representations
+
+Use the classical odd finite Weil representation of \(\mathrm{PSL}_2(\mathbf F_p)\) for p=11 or 19 (cf. finite quadratic module formula in [Strömberg](https://arxiv.org/abs/1108.0202)). Its coefficient field is \(K=\mathbf Q(\sqrt{-p})\), dimension \(d=(p-1)/2\), and it can be computed on \(F=\mathbf Q(\zeta_p)\) over K. Put \(A=(-1+\sqrt{-p})/2\), T multiplication by \(\zeta_p\); the Fourier operator is
+\[
+ S(v)=\frac1{\sqrt{-p}}\sum_{y\in R}(\zeta_p^{2y}-\zeta_p^{-2y})\sigma_{y^2}(v),
+\quad \sigma_a(\zeta_p)=\zeta_p^a
+\]
+for R the quadratic residues, with the sign chosen so \((ST)^3=1\). The minimal polynomials in the power basis are
+\[
+p=11:\ x^5-Ax^4-x^3+x^2-(1+A)x-1;
+\quad
+p=19:\ x^9-Ax^8-2x^7+(2+A)x^6+(2-A)x^5-(3+A)x^4+(A-1)x^3+2x^2-(1+A)x-1.
+\]
+The trace form is \(H_{ij}=\sum_{a\in R}\zeta_p^{a(j-i)}\). The [exact field checker](../scripts/weil-psl-prime-local-exact.js) verifies every Cayley edge in the two finite representations (orders 660 and3420), as well as preservation of H.
+
+Extend by central −1 to \(G=C_2\times\mathrm{PSL}_2(\mathbf F_p)\). Write B=STS, C=(T²B)^{-1}; projectively T and B are the opposed upper and lower unipotents, and C is an involution (the trace of the corresponding two-by-two matrix is zero). The tuple
+\[
+(-T,T,B,-C)
+\]
+has product one, generates G (the opposed unipotents generate PSL, and \((-T)^p=-I\)). The moving ranks are (5,5,5,3) and (9,9,9,5), with balanced ages respectively (3.5,2,2,1.5) and (5.5,4,4,2.5). The parabolic multiplicity ranks are therefore 8 and14. In the independent-column moving basis, local Gram ratios for \(T,-T,S,-S\) are respectively
+\[
+(-121\sqrt{-11},121,3,-30),\qquad
+(-130321\sqrt{-19},130321,1669,-4354).
+\]
+Conjugate B and C contribute the corresponding norm classes. Both fields have class number one; all odd rational factors are norms (ramified p or split primes), whereas 2 is inert and occurs with odd valuation. Thus both tuples give positive signed class **2**, genuinely nonsplit.
+
+All inertia orders divide \(2p\). The common-inertia geometric determinant theorem [rStation 66](https://rstation.ai/problems/hodge_conjecture/papers/66), independently audited in earlier notes, supplies the multiplicity determinant from powers of \(J(F_{2p})\). The rational Hodge conjecture for Fermat varieties of every dimension at twice a prime-power degree is classical Aoki (see [Aoki](https://link.springer.com/content/pdf/10.1007/BF01455974.pdf) and the historical compilation [Miranda–Movasati–Rufino–Villaflor](https://arxiv.org/pdf/2609.27301), introduction). The corresponding Fermat curve Jacobian powers satisfy rational HC by the Shioda transfer for Fermat-type abelian varieties. This uses the classical result at degrees22 and38, not the more recent conjectural extensions.
+
+The [exact braid checker](../scripts/weil-psl-prime-nonsplit-braid.js) uses the fixed Fourier matrices in split finite fields and detects square-zero pure collision logarithms by iterating the adjacent braid \(2\operatorname{ord}(g_i g_{i+1})\) times. Independent verification gives full Lie rank63 for p11 at 23 and67 (both terminal step94), and rank195 for p19 at191 (terminal step32). Thus connected monodromy is SU(4,4), respectively SU(7,7), and all powers of very general members satisfy rational HC. Both base period images are nonconstant (indeed the computed nontrivial unipotent monodromy excludes a constant polarized variation), hence exactly one-dimensional.
+
+There is an efficient general rank extension. Write \(d=4s+1\) (s=1,2 here). A negative involution \(-C\) can be split into \((-D,+DC)\), with D distinct commuting projective involution in its dihedral centralizer. The new total moving rank increases \(2s\), so balanced q increases by s. Their product is the original negative inertia and all inertia orders remain divisors of 2p. The local signed determinant is unchanged modulo norms: the two negative involutions are conjugate and the additional positive involution ratio is a norm. In the degeneration merging the two terms, the tail group is the signed Klein four; traces of its three nonidentity elements are \(-1,+1,-1\), so its invariant dimension is s. The central group has no invariants; node inertia fixes \(2s\). Graph multiplicity s and zero tail parabolic multiplicity leave exactly the preceding abelian factor as the Satake boundary. The image closure has boundary of strictly smaller dimension, so actual rank rises by at least one, equal to the increase of branch parameter dimension. Repetition gives:
+- over \(K=\mathbf Q(\sqrt{-11})\), every \(q\ge4\) admits nonsplit Weil \(2q\)-folds of actual period dimension \(q-3\);
+- over \(K=\mathbf Q(\sqrt{-19})\), every odd \(q\ge7\) admits nonsplit Weil \(2q\)-folds of dimension \(1+(q-7)/2\).
+
+All these specified pure rational Weil classes are algebraic. The full-monodromy/all-powers assertion above is proved for the base ranks q4 and q7 (not assumed for the extensions). Neither field's entire unitary moduli domain is covered. No novelty priority is asserted.
+
+## Uniform extension to infinitely many quadratic coefficient fields
+
+Let p be any prime \(p\equiv3\bmod8\), \(p\ge11\), and \(d=(p-1)/2=4s+1\). Use the same odd Weil representation and tuple. Multiplication by two sends quadratic residues R to nonresidues. Writing \(S_R=\sum_{r\in R}r\) and \(n_>=\#\{r\in R:r>p/2\}\), comparison of sums gives \(2S_R-p n_>=pd-S_R\). Thus the age deviations from half the moving rank of T and −T are opposite in ratio two, giving exact balance. The involution has trace +1 by the ordinary character table for the nonsplit torus of PSL (its lift has order four, and the quadratic torus character is −1), giving moving ranks \(2s,2s+1\) for S,−S. At an order-three node the same table gives trace 0 or −1, hence fixed dimension positive for \(d\ge5\). The base period family is nonconstant by collision of T and B, whose two vertex subgroups have no invariants and whose node contributes positive graph multiplicity.
+
+For the signed local norm class, use the integral trace lattice \(\mathcal O_F=\mathcal O_K[\zeta_p]\), Hermitian unimodular at 2. S is integral there because its Fourier denominator is a unit. The ordinary exceptional characters reduce to the two simple trivial-source modules in characteristic2, whose canonical lifts afford those same characters ([Böhmler–Farrell–Lassueur, Lemmas 5.2 and 5.4, Tables 15/17 and Table 1](https://arxiv.org/pdf/2107.06241)). Their involution restrictions consist of one fixed coordinate and \(2s\) swapped pairs by the ordinary trace +1 and the permutation-source lift, giving \(\operatorname{rank}(S-I\bmod2)=2s\). The primitive orthogonal eigensublattices' sum has quotient of F4 dimension \(2s\) in the selfdual lattice: \(S-I\) divisible by2 on a vector is exactly the condition that its half-sum eigenparts are integral. This equals the discriminant valuation of each eigensublattice by the unimodular gluing. The local determinant ratio subtracts the moving rank from that valuation, giving even parity for S and odd for −S. T and −T give units at2 since \(T-I\) is invertible there. At other inert primes averaging applies and the trace lattice is unimodular. The unique ramified p is a norm, and genus theory gives odd class number, so split rational primes are norms (an odd power of a split prime ideal is principal). The positive signed class is 2.
+
+It follows that for every such prime, \(q_0=(3p-1)/8,\ s=(p-3)/8\), together with the involution-splitting construction, gives actual nonsplit \(K\)-Weil families of dimension \(2(q_0+js)\) and period image \(j+1\), for every \(j\ge0\). For p43,59,67,163 the base abelian dimensions are32,44,50,122. The [independent mod-two and node checker](../scripts/weil-psl-prime-mod2-uniform.js) verifies ranks for these examples; the theorem uses the character-module proof rather than extrapolating finite checks. The common-inertia exponent \(2p\) is classical Aoki degree, so pure rational Weil determinants are algebraic, as also explicitly covered by [rStation 66 Corollary 2.3](https://rstation.ai/problems/hodge_conjecture/papers/66). As a literature comparison [rStation 173](https://rstation.ai/problems/hodge_conjecture/papers/173) already claims nonsplit examples over these fields with dimension \(2(p-2)\); our nonabelian construction starts at the smaller dimension \((3p-1)/4\) and gives rising period ranks. Not a priority claim or a human peer-reviewed general theorem. Full Hodge-group monodromy for all higher primes and extensions is not asserted.
