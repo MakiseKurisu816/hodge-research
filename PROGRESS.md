@@ -320,3 +320,5 @@
 - [已知 Weil 型族的统一次数存在性及终止搜索](notes/2026-12-22-weil-uniform-witness-degrees-and-algebraic-search.md)：由 Markman 的四维 Weil 类代数性与相对 Chow 空间的 properness 推出固定极化族的全部纤维共享某个有限有效见证次数界；用代数交数判定非零投影可给出保证终止的穷举搜索。目前无可用数值界，不是新的霍奇猜想证明。
 
 - [任意九的倍数导子及选定分圆因子的高维 Weil 见证](notes/2026-12-22-weil-cross-plane-composite-conductors-and-factors.md)：把原三幂导子推广到全部 n=9k（含偶 k），并允许选取完整分圆阶集合。若有 h 个三元字符轨道，则 4h 维平衡 Weil 型目标上存在具名几何整的 2h 维见证，整个二维 Weil 平面代数；给出明确 Vandermonde 非零证明和次数上界。例 n=45 的本原因子得到 16 维目标和 8 维见证；不宣告一般霍奇猜想或首发。
+
+- [任意奇素数分圆域的显式行列式见证](notes/2026-12-22-weil-odd-prime-cyclotomic-determinant-witnesses.md)：把三次 CM 交叉平面推广至每个奇素数 p、全部 n=p²k 的选定分圆因子，递归 Fermat 拼接把中心分解成 p−2 个曲线因子，独立相位消除行列式抵消。得到维数 (p−1)²h 的平衡 CM 目标，构造 (p−1)h 维几何整有效见证；再用代数逆 Lefschetz 或显式 Poincaré 对应证明整个 p−1 维有理行列式空间代数。p=5 时例为 16 维目标与四个余维 4 的行列式方向。素数幂情形已有经典 Fermat 代数性结果，不宣称代数性首证，亦不解决一般霍奇猜想。
