@@ -1,0 +1,19 @@
+# A trigonal Galois closure and exact three-primary fractional-map obstruction
+
+For the cyclic étale triple Prym fourfold P of a genus-three nonhyperelliptic curve Y, choose a generic trigonal projection by a point p of its plane quartic embedding. The full Galois closure C of \(X\to Y\to\mathbf P^1\) has group
+\[
+ \{(a_1,a_2,a_3)\in(\mathbf Z/3)^3:\sum a_i=0\}\rtimes S_3
+\]
+of order54. For the three slot maps \(p_i:C\to X\) of degree6 let \(f_i=(1-\sigma)\operatorname{AJ}p_i\). Translations of origins do not affect homology. On the primitive Prym the diagonal curve tensor is \(18H^{-1}\) (six times the primitive curve tensor \(3H^{-1}\)); all off-diagonal tensors vanish because independent sum-zero deck shifts of two slots act through nontrivial unequal primitive characters. Thus the natural three-slot rational map span has a diagonal relative curve pairing of scale18.
+
+The point is whether fractional E-linear combinations actually define integral homomorphisms, which would allow one to divide out some of 18. The [independent exact topology checker](../scripts/weil-trigonal-slot-divisibility.js) labels the nine sheets by \(3i+a\). For a transposition \(t(i,j,k)\) take \((i,a)\mapsto(j,a+k)\), \((j,a)\mapsto(i,a-k)\). Use five adjacent repeated pairs of transpositions with triples \((0,1,0),(1,2,0),(0,1,1),(1,2,0),(0,1,0)\); their product is one and generated group has order54. On the 54-sheet regular cover and nine-sheet X cover compute directed edges for each inertia, a spanning tree, fundamental cycles, relator face per sheet and branch polygon per inertia orbit. Exact F3 row reduction gives source H1 rank164 (genus82) and target rank14 (genus7). Each slot path maps an edge of the regular cover to its action on sheet \((i,0)\); subtract its sigma translate to induce \(f_i\). Testing all \(3^6\) coefficient pairs \((u_i,v_i)\) with \(a_i=u_i+v_i\omega\) gives exactly three kernel vectors:
+\[
+(0,0,0,0,0,0),\quad(2,1,2,1,2,1),\quad(1,2,1,2,1,2).
+\]
+The Prym homology sublattice is primitive in X, so divisibility in X detects actual divisibility in P. Put \(\pi=1-\omega\); the two nonzero residues are common multiples of \(\bar\pi=2+\omega\). Hence allowable fractional maps in the natural rational E span over the localization at \(\pi\) are exactly
+\[
+\mathcal O_{(\pi)}^3+\pi^{-1}\mathcal O_{(\pi)}(1,1,1).
+\]
+Indeed the /3 test excludes any reduced numerator with denominator \(\pi^2\), and multiplying higher denominators down would contradict it as well; a /π numerator is allowed precisely when all entries agree modulo π. With the scale18 pairing, any two such maps have curve pairing in \(6\mathcal O_{(\pi)}\), not a primitive mixed generator modulo3. On a quotient C/H with \(3\nmid |H|\) passing down divides by a 3-adic unit. If \(3\mid|H|\), an element of order3 either acts diagonally nontrivially on at least two slots (sum-zero) or acts as a phased 3-cycle; in both cases its fixed E-space has dimension at most1. Maps from such a quotient whose lifts lie in the three-slot span therefore factor through a rank-one module and do not evade the graph-generated mixed obstruction. This does not determine whether extra P-isotypic homomorphisms exist outside the slot span.
+
+The generic simple-trigonal family has the same topological lattice: the cyclic cover moduli is connected by transitivity of the symplectic action on nonzero cubic torsion, and on a nonhyperelliptic genus-three curve every basepoint-free trigonal pencil is the canonical system minus a point. The open of simple branching in the resulting universal marked curve is connected. Thus the computed divisor maps' topological divisibility is locally constant there. Four specified branch mergers (indices1,3,5,7) give order3 inertia in place of two transpositions, still group54 and H1 rank146, with the same /3 kernel. We do not assert that every more singular trigonal normalization has this property.
