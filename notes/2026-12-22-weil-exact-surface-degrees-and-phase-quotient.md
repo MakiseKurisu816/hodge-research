@@ -1,5 +1,7 @@
 # Exact surface degrees and Kummer phase quotients for higher-dimensional determinant witnesses
 
+**Subsequent update:** the [exact full-Jacobian degree](2026-12-22-weil-prime-full-jacobian-exact-degree.md) proves a second phase averaging formula and exact generic-fiber count for prime d≥5 with the full satellite Jacobian. The bounds in this note remain valid in their stated wider scope.
+
 We refine the degree estimates for the [composite cyclotomic family](2026-12-22-weil-composite-cyclotomic-and-degree-budgets.md), and compute the exact degree of one family of [non-divisor codimension-two witnesses](2026-12-22-weil-nondivisor-classes-and-exact-paired-completion.md). All polarizations are specified below. Degrees of complementary-dimensional effective supports are not degrees of the rational determinant representatives after Poincaré filtering.
 
 ## 1. Exact principal-product surface degree
