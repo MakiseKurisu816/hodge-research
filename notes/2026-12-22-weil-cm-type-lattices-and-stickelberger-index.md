@@ -1,5 +1,7 @@
 # Integral Fermat CM-type lattices, relative class numbers, and tensor-power realization
 
+**Subsequent update (22 December 2026):** the [Chow transfer and conductor obstruction note](2026-12-22-weil-cm-chow-transfer-and-conductor-obstruction.md) uses the externally established CM case to lift the Hodge isomorphism to Chow motives, proves a finite bank of mixed correspondences, and shows that the minimal inflation exponent is unchanged by increasing the cyclotomic conductor. The original lattice argument below by itself establishes only the Hodge realization.
+
 This note studies a different limitation of the preceding Fermat-cycle program: which rank-one CM Hodge types can be assembled from Fermat curve factors at a fixed conductor. The resulting lattice has a precise class-number index. **The tensor realization below is at the level of rational Hodge structures; it does not assert that an isomorphism to an arbitrary CM abelian variety is induced by an algebraic correspondence.** A separate subfield corollary for the already constructed algebraic determinant classes is given at the end.
 
 ## 1. The integral sign lattice and adjacent generators
