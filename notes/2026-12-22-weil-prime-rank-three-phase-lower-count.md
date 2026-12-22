@@ -1,0 +1,27 @@
+# At least 252 of the rank-three prime-field inputs have nonzero Weil projection
+
+The [degree calculation](2026-12-22-weil-prime-rank-three-joining-degrees.md) divides the 441 labeled rank-three seeds into three phase orbits, each with 21 inputs for each residue \(m\bmod 7\). Here we certify four nonzero residues per orbit. Thus at least **252 labeled inputs** have nonzero Weil projection; each of these gives degree \(449{,}064\) in \(3H\). This is not a count of distinct image surfaces, an exact count of nonzero inputs, or a new minimum.
+
+## Relative joining coefficients
+
+Use the symmetric forward-normalized representative \(C\) and the old quartic-graph seed \(C_{\mathrm{old}}\) from the [same Fermat joining](2026-12-21-weil-explicit-plane-quartic-graph-seed.md). Let \(a_j\) denote the joining functional on the matching slots \(j,14-j\), for \(j=(1,16,4)\). Using inverse characters on the source of \(p_*q^*\) identifies these slots with the maps from \(k=(8,2,11)\) to those three \(j\)'s. The corner \(e_j\operatorname{End}^0(JQ)_{\mathbf Q(\zeta_{21})}e_k\) is at most one-dimensional by a faithful prime-to-43 realization and the rank-one primitive character lines. The joining is the same fixed linear functional on this corner. Its ratio for the two seeds is therefore the scalar ratio of the two correspondence entries, whenever the old entry has nonzero joining evaluation. That old evaluation is nonzero at one slot by the cited calculation and at the other two by the rotation below.
+
+Use the coefficient place \(\zeta_{21}\mapsto 9\bmod43\). The corner entries are integral locally (the deck idempotents have denominator 21). The old entry has nonzero differential action by the calculation below. Thus the scalar ratio is integral at this place: otherwise clearing the denominator by a uniformizer would force the old entry to act as zero on differentials there. Its reduction equals the ratio computed on differentials.
+
+At \(P_0,P_1,P_\infty\) on the first arm the local parameters are \(w_p,\ w_p^{16}/(1-t)^3,\ w_p^4/t\), respectively. From the leading terms of \(h\), the ratios \(w_ph/\mathrm{parameter}\) there are \(14,36,6\). For example at \(P_1\) use \(Y=1,\ x=X\); then \(u\sim-3x^4,\ 1-t\sim-x^7,\ h\sim19/x\), giving 36. At \(P_\infty\) use \(X=1,\ z=Z\); then \(u\sim 3z^{-5},\ t\sim-z^{-7},\ h\sim25z^2\), giving 6. The three output eigenforms \(w_p^j\,dt/[t(1-t)^{e_j}]\), \(e_j=(1,4,1)\), have local coefficients \((21,-21,21)\) in those parameters. For the source eigenforms \(w_q^k ds/[s(1-s)^{e_k}]\), \(e_k=(2,1,3)\), the local trace along the unramified cubic orbit is
+\[
+\frac{3\cdot28\,(w_ph/\mathrm{parameter})\,u_q^{(k+7)/3}}{s(1-s)^{e_k+1}} .
+\]
+This follows by differentiating \(s-F=w_ph x_E\) and using \(x_E=28w_q^7/(1-s)\); the derivative of \(F\) vanishes in the first-arm local parameter. At the three matching points \((s,u_q)=(40,25),(30,34),(11,36)\). Dividing by the output coefficients gives \((36,34,4)\) modulo 43.
+
+For the old seed use its cyclic quartic quotient and involution from the same joining. The quotient traces of these three input eigenforms give \((-1,1,-1/6)\) times the quotient form on the \(B\)-line. The involution exchanges that line with the \(A\)-line with scalar \(17^{-1}\), up to one common sign. The \(A\)-line has respective output coefficients \((1,1,-1)\). Thus the old coefficients are \((5,38,35)\) up to one common sign, and the reduced new/old ratios are \((33,19,21)\) up to a common sign.
+
+## Rotation and the Fourier check
+
+Use normalized Fermat coordinates and \(d^{21}=36,\ d^3=\zeta_{21}\). The coordinate cycle \((a,b,z)\mapsto(dz,a,b/d)\) induces the order-three Klein rotation \(g\) followed by the deck shift \(-5\) on the exponent-21 arm. Cycling all blocks simultaneously leaves the joining evaluation invariant: it permutes the satellites and acts by a translation on the central elliptic Fermat cubic. In normalized coordinates its only possible projective fixed points have equal cubes, which do not lie on the cubic in characteristic 43. The old seed is invariant under \(g\) on each arm, so its displacement is the common deck shift \(-5\). The three matching slots have constant total character 14. Hence in the cyclic order \(j=(1,16,4)\) the old coefficients divided by the first are \((1,e,e^2)\), with \(e\) reducing to one of \(6,36\), allowing for the action convention. Both conventions give the same four certified nonzero residues.
+
+After the common phase is removed, swap-invariance pairs opposite frequencies. With \(R=(33,19,21)\) the reduced evaluation at \(m\) is, up to a common nonzero scalar,
+\[
+\sum_{i=0}^2 R_i e^i\bigl(9^{(j_i-7)m}+9^{-(j_i-7)m}\bigr)\pmod {43}.
+\]
+In order \(m=0,\dots,6\) the two possible vectors are \((0,33,10,0,0,10,33)\) and \((9,19,14,27,27,14,19)\). The entries at \(1,2,5,6\) are always nonzero. A zero on reduction is not evidence of vanishing over the cyclotomic coefficient field. The same simultaneous coordinate rotation moves between the three Klein orientations (since \(\alpha g\alpha^{-1}=g^{-1}\) on the marked pencil). It preserves Weil nonvanishing and conjugates phase pairs by multiplication by a unit modulo seven; changing between the common symmetric frames has zero relative shift modulo seven. The four certified nonzero-residue classes therefore give at least \(3\cdot4\cdot21=252\) labeled seeds. Each is off the zero relative residue and hence has the larger of the two degrees in the fixed joining.
