@@ -318,3 +318,5 @@
 - [秩三零相位的连接纤维化](notes/2026-12-22-weil-rank-three-zero-phase-ruling.md)：精确消元夹定交换在亏格 16 底曲线上恰有 6 个不动点，提升至特征零。中心三次商前后底亏格分别为 154、52，泛纤维均为 181；完成 63 个较低次数但 Weil 消失的零相位输入的纤维化数值。
 
 - [已知 Weil 型族的统一次数存在性及终止搜索](notes/2026-12-22-weil-uniform-witness-degrees-and-algebraic-search.md)：由 Markman 的四维 Weil 类代数性与相对 Chow 空间的 properness 推出固定极化族的全部纤维共享某个有限有效见证次数界；用代数交数判定非零投影可给出保证终止的穷举搜索。目前无可用数值界，不是新的霍奇猜想证明。
+
+- [任意九的倍数导子及选定分圆因子的高维 Weil 见证](notes/2026-12-22-weil-cross-plane-composite-conductors-and-factors.md)：把原三幂导子推广到全部 n=9k（含偶 k），并允许选取完整分圆阶集合。若有 h 个三元字符轨道，则 4h 维平衡 Weil 型目标上存在具名几何整的 2h 维见证，整个二维 Weil 平面代数；给出明确 Vandermonde 非零证明和次数上界。例 n=45 的本原因子得到 16 维目标和 8 维见证；不宣告一般霍奇猜想或首发。
