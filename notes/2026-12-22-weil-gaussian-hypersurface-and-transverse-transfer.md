@@ -1,0 +1,50 @@
+# Gaussian Weil sixfolds from a small explicit hypersurface certificate
+
+This is an independent reconstruction of the Weil-algebraicity part of [rStation paper 67 (28 October 2026)](https://rstation.ai/problems/hodge_conjecture/papers/67), not a claim of first discovery or human peer review. We replace its large Hurwitz–Hodge intersection calculation by a 15-by-15 exact stable-differential minor, and extend its local hypersurface transfer to higher codimension. The general Hodge conjecture and the full Gaussian eightfold moduli problem remain open here.
+
+## 1. A connected paired cover
+
+Let \(E=\mathbf Q(i)\). Take the \(E_8\) Cartan matrix \(C\) with diagonal 2 and edges \((1,3),(2,4),(3,4),(4,5),(5,6),(6,7),(7,8)\) equal to −1. In fundamental-weight coordinates the root normals are \(r_j=Ce_j\) and the positive form is \(h_0=C^{-1}\). Replace only \(r_4\) by \(r_4+r_3\), its reflection in the original third root. The eight reflections still generate \(W(E_8)\) since the original fourth is recovered by conjugating back.
+
+Put \(B\) equal to the integer matrix in [paper 67, (3.1)](https://rstation.ai/problems/hodge_conjecture/papers/67#), reproduced in the accompanying checker. Direct integer multiplication gives \(B^2=-I\) and \(BCB^T=C\), so \(B\) preserves the unimodular \(E_8\) lattice and is in its Weyl group (the Dynkin diagram has no outer symmetry). Thus \(b=iB\) is an involution with negative eigenspace of dimension four. The paired tuple of the eight reflections followed by \(b,b\) generates \(G=W(E_8)\cdot\mu_4\): it contains \(W(E_8)\) and \(bB^{-1}=iI\). It has product one and eighteen effective branches. The standard representation is irreducible over \(E\) with nonreal central scalar. By Chevalley–Weil its multiplicity is rank eight over \(E\), signature (4,4), since the total age for either embedding is \(16/2+2(4/2)=12\), and subtraction of 8 gives 4. Primitive rank-one group-algebra idempotents cut out an actual isogeny factor.
+
+Coalesce the nine inverse pairs. On the unramified central sphere there are \(|G|\) rational components; two-point tails are rational and contract to nodes. The oriented graph multiplicity complex in the standard representation has dimensions \(8+4=12\) in degree one and 8 in degree zero. Its homology of dimension four is a rational maximal isotropic subspace in the eight-dimensional \(E\)-multiplicity, so the rational Hermitian form is split.
+
+## 2. Exact rank fifteen
+
+On the identity central component a stable equivariant differential has a residue in each of the eight root lines at \(a_j=j\), and in the four-dimensional negative eigenspace of \(b\) at \(a_9=9\). All residues sum to zero. Form \(R_+\) with these twelve columns, and \(R_-\) using the conjugate negative eigenspace; the nullspaces have dimension four. For \(z\in\ker R_+\), the differential is
+\[
+\omega_z(t)=\sum_{k=1}^{12}\frac{z_k R_{+,k}}{t-a(k)}\,dt,
+\qquad a(k)=k\;(k\le8),\ a(k)=9\;(k>8).
+\]
+Use the analogous \(\omega_w\) for the other embedding. Contract their product using \(h_0\). The 16 bilinear products evaluated at \(t=30,31,\ldots,44\) give a 15-by-16 matrix. Reduce modulo 101 at the split embedding \(i=10\). Nullspace bases in increasing free-column RREF order yield first row
+\[
+(86,60,85,1,4,67,27,98,83,67,29,94,8,36,64,17)
+\]
+and last row
+\[
+(74,48,46,32,34,19,12,33,28,54,37,37,100,94,67,15).
+\]
+The columns \(0,1,\ldots,13,15\) (zero based) give determinant **87 modulo 101**. The unique kernel vector, normalized at coordinate 14, is \((8,48,63,35,29,16,60,58,64,19,99,3,54,39,1,0)\); viewed as a 4-by-4 matrix its determinant is 59 modulo 101. Thus the smooth nearby conormal is full-rank as well. [Independent modular checker](../scripts/weil-e8-gaussian-stable-period-rank.js) constructs all matrices from scratch. Unit pivots certify rank at least 15 over \(\mathbf Q(i)\), not merely over a finite field.
+
+Stable canonical and bicanonical pushforwards are locally free and base-change compatible, as are isotypic summands in characteristic zero. Equivariant multiplication has rank at least 15 on the stable fiber by restriction to its identity component, hence at least 15 on a smooth nearby fiber. On smooth covers the relevant invariant multiplication, contracted using the representation form, is exactly the period codifferential by the curve period map formula and invariant deformation theory. The eighteen-point Hurwitz dimension is 15: rank is therefore exactly 15. Near a smooth point of maximal rank the source fills an actual local smooth hypersurface \(Z\) in the 16-dimensional split Gaussian domain. This explicitly identifies a component and avoids the gigantic Hodge volume computation of paper 67.
+
+All inertia is order two. The integral Brauer induction argument, the cyclic supplier theorem of [Schoen 1988](https://www.numdam.org/item/CM_1988__65_1_3_0/) with its order-two paired-branch correction, and the invariant divisor correspondence and contraction are exactly those independently reconstructed in [the G34 note](2026-12-22-weil-g34-split-eightfold-independent-audit.md), §3. They apply to this finite group unchanged and give the full rational Weil determinant space at each smooth point. We have not assumed the Hodge conjecture on CM suppliers or the withdrawn eightfold manuscript.
+
+## 3. General local transverse transfer, using only surfaces
+
+Let \(E\) be any imaginary quadratic field and \(D(h)\) a unitary period domain of signature \((m,m)\). Suppose a nonempty smooth local submanifold \(Z\) of codimension \(k\) consists entirely of periods with algebraic rational Weil space. Fix an arbitrary balanced target of dimension \(2(m-r)\), where \(1\le r<m\) and \(k\le r\). We prove that its full rational Weil space is algebraic. For \(k=r=1\) this is [paper 67, Theorem B](https://rstation.ai/problems/hodge_conjecture/papers/67); higher codimension is the following elementary extension.
+
+Complete the fixed rational Hermitian target to \(h\) by an orthogonal sum of \(r\) signature-(1,1) rational spaces: choose split planes except the last, whose positive signed discriminant supplies the needed norm class. Hermitian classification over \(E/\mathbf Q\) (dimension, real signature and determinant) gives the rational isometry. Each plane's disk parametrizes polarized Weil abelian surfaces after choosing an integral lattice and clearing denominators. Their product determinant is algebraic because their individual Weil lines are divisors.
+
+Fix the target period \(a\) and an auxiliary period \(s\) in the resulting product of \(r\) disks. A real unitary transformation sends \((a,s)\) to \(z\in Z\), since the ambient domain is homogeneous. At \(z\), identify the tangent with \(m\times m\) complex matrices. The \(r\) disk tangents are rank-one maps with mutually orthogonal source lines and mutually orthogonal target lines. Such collections can be moved by the compact stabilizer \(U(m)\times U(m)\). To see that some move has full conormal quotient rank \(k\), first select \(k\) arbitrary rank-one matrices whose quotient images form a basis: rank-one matrices span the tangent. Perturb their two sets of vectors slightly to be linearly independent (a nonzero quotient minor remains nonzero), then extend each set to a basis. This says some pair of invertible complex matrices sends the first \(k\) diagonal rank-one maps to a collection with nonzero quotient minor. The minor is regular on \(GL_m(\mathbf C)^2\) (inverse matrix entries are regular there). The compact unitary product is Zariski dense, since the complexified Lie algebra is the full general linear Lie algebra. Hence the same nonvanishing open contains a pair of unitary matrices. This proves the required transversality using only \(k\) disks of the \(r\) available.
+
+The implicit-function theorem now preserves intersection with \(Z\) for every sufficiently close real unitary transformation, varying those \(k\) disk parameters while keeping the target, and the remaining disks, fixed. The rational unitary group is dense in the real unitary group by the Cayley rational chart on its Lie algebra near the identity and connectedness of \(U(m,m)\). Choose a rational isometry in this neighborhood, so the target times the auxiliary surfaces is isogenous to a period in the actual algebraic source. Transfer the rational algebraic determinant by the isogeny. Contract with the conjugate surface determinant classes and push to the target, using the nondegenerate complementary cup product pairing on each surface. This kills the other eigenline on each contraction; rational descent gives the whole two-dimensional Weil space of the fixed target. No general algebraic-cycle deformation result, Baire argument, or density-only inference is involved.
+
+The hypothesis \(k\le r\) is sufficient, not necessary: a specific c-dimensional normal quotient might be surjected by a larger deformation block if its algebraic auxiliary factor is known. Dimension alone does not guarantee transversality for an arbitrary \(k\le r^2\), since all conormal matrices may share one row factor.
+
+## 4. Consequence and precise scope
+
+Apply §3 with \(m=4,k=r=1,E=\mathbf Q(i)\). **All rational Gaussian Weil sixfold determinant classes, at every rational discriminant, are algebraic**, by this independent reconstruction of a previously posted unrefereed result. The same gives rational Hodge classes on all powers of a sixfold whose Hodge group is full special unitary, by exterior invariant theory. Paper 67 claims the stronger all-powers statement even for special members by importing a field-independent sixfold Hodge-group classification; we do not use or claim an independent audit of all its special-member cases here.
+
+For arbitrary Gaussian eightfolds neither a 16-dimensional source nor another completion has been supplied. All statements concern rational classes, not integral ones. The independent rank certificate and the higher-codimension surface-product transfer are the new contributions recorded here.
